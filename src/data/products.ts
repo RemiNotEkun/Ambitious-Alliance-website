@@ -11,6 +11,7 @@ export const products: Project[] = [
       "Needit is a buyer-led marketplace that changes the way people find products and services. Rather than searching through multiple listings, buyers post what they need and sellers respond with offers. Buyers can compare offers, select a seller and continue the conversation. Needit is designed to make buying more convenient and give sellers access to genuine demand.",
     tone: "orange",
     image: "/work/needit.jpg",
+    fullImage: "/work/needit-full.jpg",
   },
   {
     slug: "biteflow",

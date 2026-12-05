@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
 import HeroProjects from "./HeroProjects";
+import HeroVisual from "./HeroVisual";
 
 const phrases = [
   "practical solutions.",
@@ -75,30 +76,30 @@ export default function Hero() {
         variants={container}
         initial="hidden"
         animate="show"
-        className="mx-auto grid max-w-[1200px] gap-10 px-6 pb-16 pt-12 md:pt-20 lg:grid-cols-[1.7fr_1fr] lg:gap-14 lg:pb-24"
+        className="mx-auto grid max-w-[1200px] items-center gap-12 px-6 pb-16 pt-10 md:pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:pb-24"
       >
-        <motion.h1
-          variants={item}
-          aria-label="We turn ambitious ideas into practical solutions."
-          className="font-sans text-[clamp(2.25rem,4.5vw,3.1rem)] font-medium leading-[1.06] tracking-[-0.03em] text-ink"
-        >
-          <span className="block">We turn</span>
-          <span className="block font-serif italic underline decoration-brand decoration-[4px] underline-offset-[6px] [text-decoration-skip-ink:none]">
-            ambitious ideas
-          </span>
-          <span className="block min-h-[2.1em] sm:min-h-0">
-            into {typed}
-            <span
-              aria-hidden="true"
-              className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] animate-caret bg-ink"
-            />
-          </span>
-        </motion.h1>
+        <div>
+          <motion.h1
+            variants={item}
+            aria-label="We turn ambitious ideas into practical solutions."
+            className="font-sans text-[clamp(2.1rem,3.9vw,3.05rem)] font-medium leading-[1.06] tracking-[-0.03em] text-ink"
+          >
+            <span className="block">We turn</span>
+            <span className="block font-serif italic underline decoration-brand decoration-[4px] underline-offset-[6px] [text-decoration-skip-ink:none]">
+              ambitious ideas
+            </span>
+            <span className="block min-h-[2.1em]">
+              into {typed}
+              <span
+                aria-hidden="true"
+                className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] animate-caret bg-ink"
+              />
+            </span>
+          </motion.h1>
 
-        <div className="lg:pt-3">
           <motion.p
             variants={item}
-            className="max-w-[26rem] text-[16px] leading-[1.75] text-ink/70"
+            className="mt-7 max-w-[30rem] text-[16px] leading-[1.75] text-ink/70"
           >
             We design digital products, build technology and help businesses
             solve meaningful problems. From the first conversation to the
@@ -124,6 +125,10 @@ export default function Hero() {
             </Link>
           </motion.div>
         </div>
+
+        <motion.div variants={item}>
+          <HeroVisual />
+        </motion.div>
       </motion.div>
 
       <HeroProjects />

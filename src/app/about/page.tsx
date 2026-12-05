@@ -5,6 +5,7 @@ import Avatar from "@/components/Avatar";
 import ContactBand from "@/components/ContactBand";
 import { team } from "@/data/team";
 import { tints, type Tone } from "@/lib/tints";
+import FlightToAbuja from "@/components/FlightToAbuja";
 
 export const metadata: Metadata = {
   title: "About | Ambitious Alliance",
@@ -136,6 +137,8 @@ export default function AboutPage() {
           </Reveal>
         </div>
       </section>
+
+            <FlightToAbuja />
 
       {/* Mission & Vision */}
       <section className="bg-tint-page px-6 py-4">

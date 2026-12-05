@@ -8,6 +8,8 @@ export type Project = {
   tone: "orange" | "black" | "gold" | "cream";
   /** Add a screenshot at public/work/<file> and set e.g. "/work/acres.jpg" */
   image?: string;
+    /** Tall screenshot used for the hover-scroll preview */
+  fullImage?: string;
 };
 
 const base: Project[] = [
@@ -93,5 +95,11 @@ const captured = [
 ];
 
 export const projects: Project[] = base.map((p) =>
-  captured.includes(p.slug) ? { ...p, image: `/work/${p.slug}.jpg` } : p
+  captured.includes(p.slug)
+    ? {
+        ...p,
+        image: `/work/${p.slug}.jpg`,
+        fullImage: `/work/${p.slug}-full.jpg`,
+      }
+    : p
 );
