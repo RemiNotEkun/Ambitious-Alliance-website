@@ -3,6 +3,7 @@ import PageHero, { Em } from "@/components/PageHero";
 import Showcase from "@/components/Showcase";
 import ContactBand from "@/components/ContactBand";
 import { products } from "@/data/products";
+import NeeditDemo from "@/components/NeeditDemo";
 
 export const metadata: Metadata = {
   title: "Products | Ambitious Alliance",
@@ -39,7 +40,7 @@ export default function ProductsPage() {
           ))}
         </div>
       </section>
-
+      <NeeditDemo />
       <ContactBand />
     </main>
   );

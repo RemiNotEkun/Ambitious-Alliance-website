@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import Avatar from "@/components/Avatar";
 import ContactBand from "@/components/ContactBand";
 import { team } from "@/data/team";
+import ConsultantFan from "@/components/ConsultantFan";
 
 export const metadata: Metadata = {
   title: "Consultants | Ambitious Alliance",
@@ -25,7 +26,7 @@ export default function ConsultantsPage() {
         }
         intro="Our consultancy network brings together professionals with complementary technical backgrounds. Through project-based collaboration, we connect clients with specialist knowledge relevant to their challenges."
       />
-
+      <ConsultantFan people={consultants} />
       <section className="bg-tint-page px-6 pb-10 pt-4">
         <div className="mx-auto max-w-[1200px] space-y-4">
           {consultants.map((p, i) => (

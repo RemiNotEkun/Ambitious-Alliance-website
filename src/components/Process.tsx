@@ -1,5 +1,6 @@
 import Reveal from "./Reveal";
 import { tints, type Tone } from "@/lib/tints";
+import ProcessTrack from "./ProcessTrack";
 
 const steps: { title: string; text: string; tone: Tone }[] = [
   {
@@ -44,7 +45,9 @@ export default function Process() {
           </p>
         </Reveal>
 
-        <div className="mt-14 grid overflow-hidden rounded-2xl md:grid-cols-2 lg:grid-cols-5">
+        <ProcessTrack count={steps.length} />
+
+        <div className="mt-14 grid overflow-hidden rounded-2xl md:grid-cols-2 lg:mt-6 lg:grid-cols-5">
           {steps.map((s, i) => {
             const t = tints[s.tone];
             return (
